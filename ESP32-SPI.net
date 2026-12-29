@@ -1,0 +1,1196 @@
+(export
+	(version "E")
+	(design
+		(source "E:\\NERD\\001-ESP32-SPI\\ESP32-SPI\\ESP32-SPI.kicad_sch")
+		(date "2026-12-29T13:44:53")
+		(tool "Eeschema 10.0.3")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title)
+				(company)
+				(rev)
+				(date)
+				(source "ESP32-SPI.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "H1")
+			(value "~")
+			(footprint "ESP32-SPI:PinHeader_T-DISPLAY-S3")
+			(fields
+				(field
+					(name "Footprint") "ESP32-SPI:PinHeader_T-DISPLAY-S3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "New_Library")
+				(part "Pin_Header_T_Disply_S3")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32-SPI")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32-SPI.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "fb878fa0-7585-4a1e-b23a-1831a05bca7c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "SPI-Connector")
+			(footprint "Connector_PinSocket_2.54mm:PinSocket_2x05_P2.54mm_Vertical")
+			(description "Generic connector, double row, 02x05, counter clockwise pin numbering scheme (similar to DIP package numbering), script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(fields
+				(field
+					(name "Sim.Library") ".\\")
+				(field
+					(name "Footprint") "Connector_PinSocket_2.54mm:PinSocket_2x05_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, double row, 02x05, counter clockwise pin numbering scheme (similar to DIP package numbering), script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_02x05_Counter_Clockwise")
+				(description "Generic connector, double row, 02x05, counter clockwise pin numbering scheme (similar to DIP package numbering), script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sim.Library")
+				(value ".\\")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32-SPI")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32-SPI.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_2x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "22b79cf8-6c63-4ae4-b2bb-b3f1bd43ef65")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "S1")
+			(value "~")
+			(footprint "ESP32-SPI:PinSocket_T-DISPLAY-S3")
+			(fields
+				(field
+					(name "Footprint") "ESP32-SPI:PinSocket_T-DISPLAY-S3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "New_Library")
+				(part "Pin_Socket_T_Disply_S3")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "ESP32-SPI")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESP32-SPI.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "825d8b00-d5cf-4fbe-800b-8669ab984cbd")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_02x05_Counter_Clockwise")
+			(description "Generic connector, double row, 02x05, counter clockwise pin numbering scheme (similar to DIP package numbering), script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_2x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_02x05_Counter_Clockwise")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, double row, 02x05, counter clockwise pin numbering scheme (similar to DIP package numbering), script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "Pin_5")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "Pin_6")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "Pin_7")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "Pin_8")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "Pin_9")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "Pin_10")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "New_Library")
+			(part "Pin_Header_T_Disply_S3")
+			(fields
+				(field
+					(name "Reference") "H")
+				(field
+					(name "Value")
+				)
+				(field
+					(name "Footprint") "My_Library:PinHeader_T-DISPLAY-S3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "3V")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "GPIO1")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "GPIO2")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "GPIO3")
+					(type "input")
+				)
+				(pin
+					(num "5")
+					(name "GPIO10")
+					(type "input")
+				)
+				(pin
+					(num "6")
+					(name "GPIO11")
+					(type "input")
+				)
+				(pin
+					(num "7")
+					(name "GPIO12")
+					(type "input")
+				)
+				(pin
+					(num "8")
+					(name "GPIO13")
+					(type "input")
+				)
+				(pin
+					(num "9")
+					(name "NC")
+					(type "input")
+				)
+				(pin
+					(num "10")
+					(name "NC")
+					(type "input")
+				)
+				(pin
+					(num "11")
+					(name "GND")
+					(type "input")
+				)
+				(pin
+					(num "12")
+					(name "5V")
+					(type "input")
+				)
+				(pin
+					(num "13")
+					(name "3V")
+					(type "input")
+				)
+				(pin
+					(num "14")
+					(name "GND")
+					(type "input")
+				)
+				(pin
+					(num "15")
+					(name "GND")
+					(type "input")
+				)
+				(pin
+					(num "16")
+					(name "NC")
+					(type "input")
+				)
+				(pin
+					(num "17")
+					(name "GPIO16")
+					(type "input")
+				)
+				(pin
+					(num "18")
+					(name "GPIO21")
+					(type "input")
+				)
+				(pin
+					(num "19")
+					(name "GPIO17")
+					(type "input")
+				)
+				(pin
+					(num "20")
+					(name "GPIO18")
+					(type "input")
+				)
+				(pin
+					(num "21")
+					(name "GPIO44")
+					(type "input")
+				)
+				(pin
+					(num "22")
+					(name "GPIO43")
+					(type "input")
+				)
+				(pin
+					(num "23")
+					(name "GND")
+					(type "input")
+				)
+				(pin
+					(num "24")
+					(name "GND")
+					(type "input")
+				)
+			)
+		)
+		(libpart
+			(lib "New_Library")
+			(part "Pin_Socket_T_Disply_S3")
+			(fields
+				(field
+					(name "Reference") "S")
+				(field
+					(name "Value")
+				)
+				(field
+					(name "Footprint") "My_Library:PinSocket_T-DISPLAY-S3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "3V")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "GPIO1")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "GPIO2")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "GPIO3")
+					(type "input")
+				)
+				(pin
+					(num "5")
+					(name "GPIO10")
+					(type "input")
+				)
+				(pin
+					(num "6")
+					(name "GPIO11")
+					(type "input")
+				)
+				(pin
+					(num "7")
+					(name "GPIO12")
+					(type "input")
+				)
+				(pin
+					(num "8")
+					(name "GPIO13")
+					(type "input")
+				)
+				(pin
+					(num "9")
+					(name "NC")
+					(type "input")
+				)
+				(pin
+					(num "10")
+					(name "NC")
+					(type "input")
+				)
+				(pin
+					(num "11")
+					(name "GND")
+					(type "input")
+				)
+				(pin
+					(num "12")
+					(name "5V")
+					(type "input")
+				)
+				(pin
+					(num "13")
+					(name "3V")
+					(type "input")
+				)
+				(pin
+					(num "14")
+					(name "GND")
+					(type "input")
+				)
+				(pin
+					(num "15")
+					(name "GND")
+					(type "input")
+				)
+				(pin
+					(num "16")
+					(name "NC")
+					(type "input")
+				)
+				(pin
+					(num "17")
+					(name "GPIO16")
+					(type "input")
+				)
+				(pin
+					(num "18")
+					(name "GPIO21")
+					(type "input")
+				)
+				(pin
+					(num "19")
+					(name "GPIO17")
+					(type "input")
+				)
+				(pin
+					(num "20")
+					(name "GPIO18")
+					(type "input")
+				)
+				(pin
+					(num "21")
+					(name "GPIO44")
+					(type "input")
+				)
+				(pin
+					(num "22")
+					(name "GPIO43")
+					(type "input")
+				)
+				(pin
+					(num "23")
+					(name "GND")
+					(type "input")
+				)
+				(pin
+					(num "24")
+					(name "GND")
+					(type "input")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Connector_Generic")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym")
+		)
+		(library
+			(logical "New_Library")
+			(uri "${KIPRJMOD}/New_Library.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "/1")
+			(class "Default")
+			(node
+				(ref "H1")
+				(pin "1")
+				(pinfunction "3V_1")
+				(pintype "input")
+			)
+			(node
+				(ref "S1")
+				(pin "1")
+				(pinfunction "3V_1")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "2")
+			(name "/2")
+			(class "Default")
+			(node
+				(ref "H1")
+				(pin "2")
+				(pinfunction "GPIO1_2")
+				(pintype "input")
+			)
+			(node
+				(ref "S1")
+				(pin "2")
+				(pinfunction "GPIO1_2")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "3")
+			(name "/3-SCLK")
+			(class "Default")
+			(node
+				(ref "H1")
+				(pin "3")
+				(pinfunction "GPIO2_3")
+				(pintype "input")
+			)
+			(node
+				(ref "J1")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "S1")
+				(pin "3")
+				(pinfunction "GPIO2_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "4")
+			(name "/4")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "5")
+			(name "/4-RST")
+			(class "Default")
+			(node
+				(ref "H1")
+				(pin "4")
+				(pinfunction "GPIO3_4")
+				(pintype "input")
+			)
+			(node
+				(ref "J1")
+				(pin "6")
+				(pinfunction "Pin_6_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "S1")
+				(pin "4")
+				(pinfunction "GPIO3_4")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "6")
+			(name "/5")
+			(class "Default")
+			(node
+				(ref "H1")
+				(pin "5")
+				(pinfunction "GPIO10_5")
+				(pintype "input")
+			)
+			(node
+				(ref "S1")
+				(pin "5")
+				(pinfunction "GPIO10_5")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "7")
+			(name "/5V")
+			(class "Default")
+			(node
+				(ref "H1")
+				(pin "12")
+				(pinfunction "5V_12")
+				(pintype "input")
+			)
+			(node
+				(ref "J1")
+				(pin "10")
+				(pinfunction "Pin_10_10")
+				(pintype "passive")
+			)
+			(node
+				(ref "S1")
+				(pin "12")
+				(pinfunction "5V_12")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "8")
+			(name "/6")
+			(class "Default")
+			(node
+				(ref "H1")
+				(pin "6")
+				(pinfunction "GPIO11_6")
+				(pintype "input")
+			)
+			(node
+				(ref "S1")
+				(pin "6")
+				(pinfunction "GPIO11_6")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "9")
+			(name "/7-MOSI")
+			(class "Default")
+			(node
+				(ref "H1")
+				(pin "7")
+				(pinfunction "GPIO12_7")
+				(pintype "input")
+			)
+			(node
+				(ref "J1")
+				(pin "5")
+				(pinfunction "Pin_5_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "S1")
+				(pin "7")
+				(pinfunction "GPIO12_7")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "10")
+			(name "/8")
+			(class "Default")
+			(node
+				(ref "H1")
+				(pin "8")
+				(pinfunction "GPIO13_8")
+				(pintype "input")
+			)
+			(node
+				(ref "S1")
+				(pin "8")
+				(pinfunction "GPIO13_8")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "11")
+			(name "/9")
+			(class "Default")
+			(node
+				(ref "H1")
+				(pin "9")
+				(pinfunction "NC_9")
+				(pintype "input")
+			)
+			(node
+				(ref "S1")
+				(pin "9")
+				(pinfunction "NC_9")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "12")
+			(name "/10")
+			(class "Default")
+			(node
+				(ref "H1")
+				(pin "10")
+				(pinfunction "NC_10")
+				(pintype "input")
+			)
+			(node
+				(ref "S1")
+				(pin "10")
+				(pinfunction "NC_10")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "13")
+			(name "/13")
+			(class "Default")
+			(node
+				(ref "H1")
+				(pin "13")
+				(pinfunction "3V_13")
+				(pintype "input")
+			)
+			(node
+				(ref "S1")
+				(pin "13")
+				(pinfunction "3V_13")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "14")
+			(name "/16")
+			(class "Default")
+			(node
+				(ref "H1")
+				(pin "16")
+				(pinfunction "NC_16")
+				(pintype "input")
+			)
+			(node
+				(ref "S1")
+				(pin "16")
+				(pinfunction "NC_16")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "15")
+			(name "/17-MISO")
+			(class "Default")
+			(node
+				(ref "H1")
+				(pin "17")
+				(pinfunction "GPIO16_17")
+				(pintype "input")
+			)
+			(node
+				(ref "J1")
+				(pin "7")
+				(pinfunction "Pin_7_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "S1")
+				(pin "17")
+				(pinfunction "GPIO16_17")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "16")
+			(name "/18-SCS")
+			(class "Default")
+			(node
+				(ref "H1")
+				(pin "18")
+				(pinfunction "GPIO21_18")
+				(pintype "input")
+			)
+			(node
+				(ref "J1")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "S1")
+				(pin "18")
+				(pinfunction "GPIO21_18")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "17")
+			(name "/19")
+			(class "Default")
+			(node
+				(ref "H1")
+				(pin "19")
+				(pinfunction "GPIO17_19")
+				(pintype "input")
+			)
+			(node
+				(ref "S1")
+				(pin "19")
+				(pinfunction "GPIO17_19")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "18")
+			(name "/20")
+			(class "Default")
+			(node
+				(ref "H1")
+				(pin "20")
+				(pinfunction "GPIO18_20")
+				(pintype "input")
+			)
+			(node
+				(ref "S1")
+				(pin "20")
+				(pinfunction "GPIO18_20")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "19")
+			(name "/21")
+			(class "Default")
+			(node
+				(ref "H1")
+				(pin "21")
+				(pinfunction "GPIO44_21")
+				(pintype "input")
+			)
+			(node
+				(ref "S1")
+				(pin "21")
+				(pinfunction "GPIO44_21")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "20")
+			(name "/22")
+			(class "Default")
+			(node
+				(ref "H1")
+				(pin "22")
+				(pinfunction "GPIO43_22")
+				(pintype "input")
+			)
+			(node
+				(ref "S1")
+				(pin "22")
+				(pinfunction "GPIO43_22")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "21")
+			(name "/GND")
+			(class "Default")
+			(node
+				(ref "H1")
+				(pin "11")
+				(pinfunction "GND_11")
+				(pintype "input")
+			)
+			(node
+				(ref "H1")
+				(pin "14")
+				(pinfunction "GND_14")
+				(pintype "input")
+			)
+			(node
+				(ref "H1")
+				(pin "15")
+				(pinfunction "GND_15")
+				(pintype "input")
+			)
+			(node
+				(ref "H1")
+				(pin "23")
+				(pinfunction "GND_23")
+				(pintype "input")
+			)
+			(node
+				(ref "H1")
+				(pin "24")
+				(pinfunction "GND_24")
+				(pintype "input")
+			)
+			(node
+				(ref "J1")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "8")
+				(pinfunction "Pin_8_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "S1")
+				(pin "11")
+				(pinfunction "GND_11")
+				(pintype "input")
+			)
+			(node
+				(ref "S1")
+				(pin "14")
+				(pinfunction "GND_14")
+				(pintype "input")
+			)
+			(node
+				(ref "S1")
+				(pin "15")
+				(pinfunction "GND_15")
+				(pintype "input")
+			)
+			(node
+				(ref "S1")
+				(pin "23")
+				(pinfunction "GND_23")
+				(pintype "input")
+			)
+			(node
+				(ref "S1")
+				(pin "24")
+				(pinfunction "GND_24")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "22")
+			(name "unconnected-(J1-Pin_9-Pad9)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "9")
+				(pinfunction "Pin_9_9")
+				(pintype "passive+no_connect")
+			)
+		)
+	)
+)
